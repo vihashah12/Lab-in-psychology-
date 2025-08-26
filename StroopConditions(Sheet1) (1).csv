@@ -1,0 +1,5 @@
+word,color,stim_condition,correct_response
+RED,red,congruent ,r
+BLUE,blue,congruent ,b
+RED,blue,incongruent,b
+BLUE,red,incongruent,r
